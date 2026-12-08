@@ -1,29 +1,71 @@
-# Projeto 7 — Assistente de Triagem Clínica (protótipo acadêmico)
+# Projeto 7 — Assistente de Triagem Clínica
 
-Aplicação desktop em Python/Tkinter para demonstrar classificação experimental com dados sintéticos.
+**Projeto de Conclusão de Curso — SENAC-RS**
 
-## Tecnologias
-- Python e Tkinter (interface)
-- SQLite (base de treinamento e histórico)
-- Scikit-learn: Regressão Logística multiclasse
-- PyTorch: rede neural MLP
+Aplicação desktop desenvolvida em Python, utilizando Inteligência Artificial, Aprendizado de Máquina e Redes Neurais para demonstrar a classificação experimental de urgência e especialidade de atendimento.
 
-## Instalação
-1. Extraia todo o ZIP em uma pasta.
+A proposta integra conhecimentos de programação, banco de dados, processamento de dados e treinamento de modelos de Machine Learning.
+
+A solução implementa dois classificadores:
+
+- **Regressão Logística:** utilizando Scikit-learn.
+- **Rede Neural MLP:** desenvolvida com PyTorch.
+
+## Tecnologias utilizadas
+
+- Python
+- Tkinter
+- SQLite
+- Pandas e NumPy
+- Scikit-learn
+- PyTorch
+- Matplotlib
+- Joblib
+
+## Funcionalidades
+
+- Painel inicial com indicadores do sistema.
+- Cadastro de novas simulações de triagem.
+- Classificação experimental de urgência.
+- Classificação experimental de especialidade.
+- Treinamento dos modelos de Machine Learning.
+- Treinamento de rede neural MLP.
+- Histórico de simulações armazenadas no SQLite.
+- Visualização de métricas de desempenho.
+
+## Estrutura do projeto
+
+- `main.py` — interface principal.
+- `database.py` — gerenciamento do banco SQLite.
+- `ml_model.py` — modelos de Regressão Logística.
+- `nn_model.py` — implementação da rede neural MLP.
+- `train.py` — treinamento dos modelos.
+- `models/` — modelos treinados e codificadores.
+- `requirements.txt` — dependências do projeto.
+
+## Instalação e execução
+
+1. Baixe ou clone o repositório.
 2. Abra a pasta no VS Code.
-3. Crie/ative seu ambiente virtual (opcional, recomendado).
-4. Instale: `python -m pip install -r requirements.txt`
-5. Execute: `python main.py`
+3. Crie e ative um ambiente virtual.
+4. Instale as dependências:
 
-## Navegação
-- **Início:** indicadores do banco e status dos modelos.
-- **Nova simulação:** formulário para os cinco atributos de entrada.
-- **Treinamento:** geração da base e treinamento dos algoritmos.
-- **Histórico:** consulta aos registros armazenados no SQLite.
-- **Desempenho:** explicação das métricas impressas no terminal durante o treinamento.
-- **Sobre:** tecnologias, objetivo e limitações.
+```bash
+python -m pip install -r requirements.txt
+```
 
-## Observação acadêmica e de segurança
-Os registros de treinamento são sintéticos e os rótulos são definidos por regras artificiais. Portanto, métricas e previsões servem exclusivamente para demonstrar o funcionamento dos algoritmos. O programa não foi validado clinicamente, não é dispositivo médico e não deve ser utilizado para diagnóstico, classificação real de pacientes ou decisão de atendimento.
+5. Execute a aplicação:
 
-O banco `triagem.db` é criado automaticamente na primeira execução. Os modelos ficam em `models/`.
+```bash
+python main.py
+```
+
+O banco de dados SQLite é criado automaticamente na primeira execução.
+
+## Finalidade e limitações
+
+O projeto tem finalidade demonstrativa e educacional, utilizando dados sintéticos e rótulos gerados por regras artificiais.
+
+Os modelos não possuem validação clínica e suas classificações não devem ser utilizadas para diagnóstico, priorização real de pacientes ou decisões assistenciais.
+
+**Desenvolvimento:** Projeto de Conclusão de Curso — SENAC-RS.
