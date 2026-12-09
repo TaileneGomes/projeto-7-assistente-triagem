@@ -70,9 +70,8 @@ class AppTriagem(tk.Tk):
             b.pack(fill="x", padx=10, pady=2)
             self.nav_buttons[label] = b
         tk.Frame(self.sidebar, bg="#36516F", height=1).pack(fill="x", padx=18, pady=(25, 14))
-        tk.Label(self.sidebar, text="AMBIENTE ACADÊMICO\nDados inteiramente sintéticos",
-                 justify="left", bg=C["navy"], fg="#B8CBE0", font=("Segoe UI", 8),
-                 ).pack(anchor="w", padx=22)
+        tk.Label(self.sidebar, text="PROJETO DE CONCLUSÃO DE CURSO\nSENAC-RS", font=("Segoe UI", 8, "bold"), bg="#142F50",
+                 fg="#B8C7D9", justify="center",anchor="center", wraplength=185).pack(fill="x", padx=5, pady=10)
 
         self.main = tk.Frame(self, bg=C["bg"])
         self.main.pack(side="left", fill="both", expand=True)
@@ -86,7 +85,7 @@ class AppTriagem(tk.Tk):
                  font=("Segoe UI", 8, "bold")).pack(side="right", padx=25)
         self.body = tk.Frame(self.main, bg=C["bg"], padx=26, pady=22)
         self.body.pack(fill="both", expand=True)
-        footer = tk.Label(self.main, text="Projeto acadêmico com dados sintéticos — não utilizar para decisões clínicas.",
+        footer = tk.Label(self.main, text="Projeto de Conclusão de Curso — SENAC-RS | Protótipo experimental, não validado clinicamente.",
                           bg="#E8EEF4", fg=C["red"], font=("Segoe UI", 8, "bold"), pady=8)
         footer.pack(fill="x", side="bottom")
 
